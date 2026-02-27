@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# URL-shorter
+ URL단축기입니다. 고강혁과 함께 만드는
+>>>>>>> 6d3a7056ecfd7ccb7314656f79523c86e47a059f
